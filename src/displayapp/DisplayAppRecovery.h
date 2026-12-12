@@ -38,6 +38,7 @@ namespace Pinetime {
     class SimpleWeatherService;
     class MusicService;
     class NavigationService;
+    class CameraService;
   }
 
   namespace System {
@@ -75,6 +76,8 @@ namespace Pinetime {
       void Register(Pinetime::Controllers::SimpleWeatherService* weatherService);
       void Register(Pinetime::Controllers::MusicService* musicService);
       void Register(Pinetime::Controllers::NavigationService* NavigationService);
+      void Register(Pinetime::Controllers::CameraService* /*cameraService*/) {
+      }
 
     private:
       TaskHandle_t taskHandle;

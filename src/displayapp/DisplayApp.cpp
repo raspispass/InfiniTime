@@ -730,6 +730,10 @@ void DisplayApp::Register(Pinetime::Controllers::MusicService* musicService) {
   this->controllers.musicService = musicService;
 }
 
+void DisplayApp::Register(Pinetime::Controllers::CameraService* cameraService) {
+  this->controllers.cameraService = cameraService;
+}
+
 void DisplayApp::Register(Pinetime::Controllers::NavigationService* NavigationService) {
   this->controllers.navigationService = NavigationService;
 }
